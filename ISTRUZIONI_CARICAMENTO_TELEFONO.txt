@@ -1,0 +1,15 @@
+MARIÙ — PACCHETTO CORRETTO PER GITHUB DA TELEFONO
+
+Questo ZIP NON ha cartelle: tutti i file sono allo stesso livello.
+
+PASSAGGI:
+1. Estrai lo ZIP.
+2. Apri la cartella estratta.
+3. Su GitHub cancella i vecchi file del repository.
+4. Carica TUTTI i file estratti insieme, non solo index.html.
+5. Il file index.html e tutte le foto/video devono stare nella root del repository, cioè nella schermata principale, non dentro una cartella.
+
+IMPORTANTE:
+- Non caricare lo ZIP chiuso.
+- Non caricare la cartella intera: entra dentro la cartella e seleziona tutti i file.
+- Se vedi testo blu o immagini con punto interrogativo, significa che non hai caricato tutti i file oppure li hai messi dentro una sottocartella.
